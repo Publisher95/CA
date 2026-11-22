@@ -2083,6 +2083,7 @@ Here, we can see that if we use the inductive case, then we get the idea that $\
 Thus, we can say that $\frac{d}{dz} z^k = kz^{k-1}$.
 Therefore, $\frac{d}{dz} z^n = nz^{n-1}$.\\
 
+
 \noindent{\bf Task 99} Show that any polynomial $p(z) = a_nz^n + a_{n-1}z^{n-1} + ... + a_1z + a_0$ is complex differentiable. \\
 %\noindent{\bf a} \\
 Here our polynomial can be understood as the derivative of a sum rule, thus the terms can be differentiable by themselves.
@@ -2099,24 +2100,63 @@ This becomes $\frac{0(z^n) - 1(nz^{n-1})}{z^{2n}}$.\\
 This then can be reduced into a simple problem of $-nz^{n-1-2n}$ which equals $-nz^{-n-1}$.\\
 Thus, the derivative of $f(z) = z^{-n}$ is $-nz^{-n-1}$.\\
 
-%todo
+
 \noindent{\bf Task 101} Show that, for any $n \in \mathbb{N}_+$, the derivative of $f(z) = z^{1/n}$ is $f'(z) = \frac{1}{n}z^{(1/n)-1}$.\\
 %\noindent{\bf a} \\
 Here we want to break this function into mulitple different parts and use the chain rule on the function.
+Lets assume that $f(z) = z^n = f(g(n))$, then we can have $f(g(1/n)) = z^{1/n}$. 
+Therefore we can also say that $f'(z) = nz^{n-1} = f'(g(n))*g'(n)$. \\
+Which would mean that $f'(g(1/n))g'(1/n) = \dfrac{1}{n}z^{1/n - 1}$\\
+Thus the derative of $z^{1/n}$ is $\frac{1}{n}z^{(1/n) - 1}$.\\
+QED\\
 
 
+%I AINT WRITING ALL THAT
+\noindent{\bf Task 102} Cauchy-Riemann equation proof \\
+%\noindent{\bf a} \\
+$f(z) = u(x,y) + iv(x,y), z = x + yi$ 
 
+
+\noindent{\bf a} With respect to x\\
+
+$\lim_{\Delta x \to 0} \frac{f(z_0 + \Delta x) - f(z_0)}{\Delta x}$\\
+This limit can be remade into the limit of the functions $u(x,y) and v(x,y)$, 
+and defined as such:\\
+$\lim_{\Delta x \to 0} \frac{u(x_0 + \Delta x, y_0) + iv(x_0 +\Delta x, y_0) - u(x_0, y_0) - iv(x_0, y_0)}{\Delta x}$.\\
+When at this point, it obvious that these two limits can be split up into two different limits:\\
+$\lim_{\Delta x \to 0} \frac{u(x_0 + \Delta x, y_0) - u(x_0, y_0)}{\Delta x} + i\frac{v(x_0 +\Delta x, y_0) - v(x_0, y_0)}{\Delta x}$.\\
+Which both of these can be evaulated as parital deravtives with respect to x, and so: 
+$\frac{\partial u}{\partial x}u(x_0, y_0) + i\frac{\partial v}{\partial x}v(x_0, y_0)$\\ 
+
+
+\noindent{\bf b} With respect to y\\
+
+Here its the same process as the partial derivative with respect to x, however, instead we take a look at the complex plane.
+So, we have: \\
+$\lim_{\Delta y \to 0} \frac{u(x_0, y_0 + i \Delta y) + iv(x_0, y_0 + i\Delta y) - u(x_0, y_0) - iv(x_0, y_0)}{i\Delta y}$.\\
+$\lim_{\Delta y \to 0} \frac{u(x_0, y_0 + i \Delta y) - u(x_0, y_0)}{i\Delta y} + \frac{iv(x_0, y_0 + i\Delta y)  - iv(x_0, y_0)}{i\Delta y}$.\\
+Here we can factor out an i from the left equation, and put the i in the numerator by taking the complex conjugate on the top and bottom for the right.\\
+$-i\frac{\partial u}{\partial y}u(x_0, y_0) + \frac{\partial v}{\partial y}v(x_0, y_0)$\\ 
+
+\noindent{\bf c} When they equal one another\\
+
+$\frac{\partial u}{\partial x}u(x_0, y_0) + i\frac{\partial v}{\partial x}v(x_0, y_0) = -i\frac{\partial u}{\partial y}u(x_0, y_0) + \frac{\partial v}{\partial y}v(x_0, y_0)$\\
+We see that here the real part and complex parts equal each other, so: \\
+$\frac{\partial u}{\partial x}u(x_0, y_0) = \frac{\partial v}{\partial y}v(x_0, y_0)$\\
+and\\
+$\frac{\partial v}{\partial x}v(x_0, y_0) = -\frac{\partial u}{\partial y}u(x_0, y_0)$
 
 
 %todo
-\noindent{\bf Task 102} \\
-%\noindent{\bf a} \\
+\noindent{\bf Task 103} Write each of the following functions in the form $x + yi \mapsto u(x,y) + iv(x,y)$, then verify the Cauchy-Riemann equations using derivative rules you know from calculus with real variables:\\
+
+\noindent{\bf a} $z \mapsto z^2$ \\
 
 
-%todo
-\noindent{\bf Task 103} \\
-%\noindent{\bf a} \\
+\noindent{\bf b} $z \mapsto 1/z$ \\
 
+
+\noindent{\bf c} $z \mapsto exp z$\\
 
 %todo
 \noindent{\bf Task 104} \\
@@ -2154,23 +2194,21 @@ Here we want to break this function into mulitple different parts and use the ch
 
 
 \noindent{\bf a} $x \mapsto x^2, x_0 = 1$ \\
-$f'(x) = 2x$
-$T_1(x) = x^2 + 2x(x-1) = x^2 + 2x^2 - 2x = 3x^2 - 2x$
-$T_1(1) = 3 - 2 = 1$
-
-
+$f'(x) = 2x$\\
+$T_1(x) = 1 + 2(x-1) = 2x - 1$\\
 
 \noindent{\bf b} $x \mapsto x^2, x_0 = -1$\\
-$f'(x) = 2x$
-$T_1(x) = x^2 + 2x(x-1) = x^2 + 2x^2 - 2x = 3x^2 - 2x$
-$T_1(-1) = -3 + 2 = -1$
-
+$f'(x) = 2x$\\
+$T_1(x) = -1 - 2(x+1) = -2x - 3$\\
 
 
 \noindent{\bf c} $x \mapsto x^2, x_0 = 0$\\
+$f'(x) = 2x$\\
+$T_(x) = 0 + 0(x-0) = 0$\\
 
 \noindent{\bf d} $x \mapsto e^x, x_0 = 0$\\
-
+$f'(x) = e^x$
+$T_1(x) = 1 + 1(x-1) = x$
 
 
 %todo
