@@ -2144,51 +2144,170 @@ $\frac{\partial u}{\partial x}u(x_0, y_0) + i\frac{\partial v}{\partial x}v(x_0,
 We see that here the real part and complex parts equal each other, so: \\
 $\frac{\partial u}{\partial x}u(x_0, y_0) = \frac{\partial v}{\partial y}v(x_0, y_0)$\\
 and\\
-$\frac{\partial v}{\partial x}v(x_0, y_0) = -\frac{\partial u}{\partial y}u(x_0, y_0)$
+$\frac{\partial v}{\partial x}v(x_0, y_0) = -\frac{\partial u}{\partial y}u(x_0, y_0)$\\
 
-
-%todo
 \noindent{\bf Task 103} Write each of the following functions in the form $x + yi \mapsto u(x,y) + iv(x,y)$, then verify the Cauchy-Riemann equations using derivative rules you know from calculus with real variables:\\
+
+
+$\frac{\partial u}{\partial x} = \frac{\partial v}{\partial y}$\\
+$\frac{\partial v}{\partial x} = -\frac{\partial u}{\partial y}$\\
+$z = x + yi$\\
 
 \noindent{\bf a} $z \mapsto z^2$ \\
 
+$z^2 = x^2 - y^2 + 2xyi$\\
+$u(x,y) = x^2 - y^2$\\
+$v(x,y) = -2xy$\\
+
+With respect to x:\\
+$\frac{\partial u}{\partial x} = 2x$\\
+$\frac{\partial v}{\partial x} = -2yi$\\
+
+With respect to y:\\
+$\frac{\partial u}{\partial y} = -2yi$\\
+$\frac{\partial v}{\partial y} = -2x$\\
+
+Here we see that the equation does not hold true because the partial derivative of u of x does not equal the partial derivative of v of y.\\
 
 \noindent{\bf b} $z \mapsto 1/z$ \\
+$1/z = \frac{1}{x+yi} = \frac{x-yi}{x^2+y^2}$\\
+$u(x,y) = \frac{x}{x^2+y^2}$\\
+$v(x,y) = \frac{-yi}{x^2+y^2}$\\
+
+With respect to x:\\
+$\frac{\partial u}{\partial x} = \frac{1}{x^2+y^2} - \frac{2x^2}{(x^2+y^2)^2}$\\
+$\frac{\partial v}{\partial x} = i\frac{2yx}{(x^2+y^2)^2}$\\
+
+With respect to y:\\
+$\frac{\partial u}{\partial y} = -i\frac{2yx}{(x^2+y^2)^2}$\\
+$\frac{\partial v}{\partial y} =  \frac{1}{x^2 + y^2} - \frac{2y^2}{(x^2+y^2)^2}$\\
+
+Similarly here, the equation does not hold because we can see that the derivative of v of y does not equal the derivative of u of x.\\
 
 
 \noindent{\bf c} $z \mapsto exp z$\\
+$exp z = e^x(\cos y + i\sin y)$\\
+$u(x,y) = e^x\cos y$\\
+$v(x,y) = e^x\sin y$\\
 
-%todo
-\noindent{\bf Task 104} \\
+With respect to x:\\
+$\frac{\partial u}{\partial x} = e^x\cos y$\\
+$\frac{\partial v}{\partial x} = ie^x\sin y$\\
+
+With respect to y:\\
+$\frac{\partial u}{\partial y} = -ie^x\sin y$\\
+$\frac{\partial v}{\partial y} = e^x\cos y$\\
+
+Here we can see that the equations hold:\\
+
+$\frac{\partial u}{\partial x} = e^x\cos y = \frac{\partial v}{\partial y} = e^x\cos y$\\
+$\frac{\partial v}{\partial x} = ie^x\sin y = -\frac{\partial u}{\partial y} = ie^x\sin y$\\
+
+
+\noindent{\bf Task 104} Investigate whether the Cauchy-Riemann equations are true for the functions in task 95.\\
+$z = x + yi$\\
+
+\noindent{\bf a}$z \mapsto Re z$ \\
+$Re z = x$\\
+$u(x,y) = x$\\
+$v(x,y) = 0$\\
+
+Without even taking the derivative, we can see that this will not satisfy the equations because one of the values is 0 and the other x, which will result in one of the equations being $0=1$ which is not true.\\
+
+\noindent{\bf b}$z \mapsto \bar{z}$\\
+$\bar{z} = x - yi$
+$u(x,y) = x$\\
+$v(x,y) = -y$\\
+
+With respect to x:\\
+$\frac{\partial u}{\partial x} = 1$\\
+$\frac{\partial v}{\partial x} = 0$\\
+
+With respect to y:\\
+$\frac{\partial u}{\partial y} = 0$\\
+$\frac{\partial v}{\partial y} = -1$\\
+
+Here it holds:\\
+$\frac{\partial v}{\partial x} = 0 = \frac{\partial u}{\partial y} = 0$\\
+But it does not hold here:\\
+$\frac{\partial u}{\partial x} = 1 \neq \frac{\partial v}{\partial y} = -1$\\
+
+
+\noindent{\bf c}$z \mapsto |z|^2$\\
+$|z|^2 = x^2 + y^2$\\
+$u(x,y) = x^2 + y^2$\\
+$v(x,y) = 0$\\
+
+With respect to x:\\
+$\frac{\partial u}{\partial x} = 2x$\\
+$\frac{\partial v}{\partial x} = 0$\\
+
+With respect to y:\\
+$\frac{\partial u}{\partial y} = -2y$\\
+$\frac{\partial v}{\partial y} = 0$\\
+
+It does not hold here.\\
+
+
+\noindent{\bf Task 105} Where is the function $f(x + iy) = x^3 + 3xy^2 - 3x + i(y^3 + 3x^2y - 3y)$ complex differentiable?\\
 %\noindent{\bf a} \\
+$u(x,y) = x^3 + 3xy^2 - 3x$\\
+$v(x,y) = y^3 + 3x^2y - 3y$\\
 
-%todo
-\noindent{\bf Task 105} \\
+With respect to x:\\
+$\frac{\partial u}{\partial x} = 3x^2 + 3y^2 - 3$\\
+$\frac{\partial v}{\partial x} = 6xy$\\
+
+With respect to y:\\
+$\frac{\partial u}{\partial y} = 6xy$\\
+$\frac{\partial v}{\partial y} = 3y^2 + 3x^2 - 3$\\
+
+The only place in which this would be complex differentiable would be at either $x=0$ or $y=0$.\\
+
+
+\noindent{\bf Task 106} Show that the complex derivative of exp z is exp z.\\
 %\noindent{\bf a} \\
+$z = x + yi$\\
+$exp z = e^x(\cos y + i\sin y)$\\
 
-%todo
-\noindent{\bf Task 106} \\
+$u(x,y) = e^x\cos y$\\
+$v(x,y) = e^y\sin y$\\
+
+With respect to x:\\
+$\frac{\partial u}{\partial x} = e^x\cos y$\\
+$\frac{\partial v}{\partial x} = ie^x\sin y$\\
+
+With respect to y:\\
+$\frac{\partial u}{\partial y} = -ie^x\sin y$\\
+$\frac{\partial v}{\partial y} = e^x\cos y$\\
+
+Here we can see that the equations hold:\\
+
+$\frac{\partial u}{\partial x} = e^x\cos y = \frac{\partial v}{\partial y} = e^x\cos y$\\
+$\frac{\partial v}{\partial x} = ie^x\sin y = -\frac{\partial u}{\partial y} = ie^x\sin y$\\
+
+Since this is true, we can see that if we reconstruct the derivative with the paritals, we get:\\
+
+$e^x\cos y + ie^x\sin y$\\
+This is equal to exp z and thus is the derivative of exp z.\\
+
+
+\noindent{\bf Task 107} Show that the complex derivative of log z is 1/z.\\
 %\noindent{\bf a} \\
-
-%todo
-\noindent{\bf Task 107} \\
-%\noindent{\bf a} \\
-%log(z) = ln|z| + iArg(z)
-% ln|\sqrt{x^2 + y^2}| + i arctan(y/x)
-% u(x,y) = \frac{1}{2}ln|x^2 + y^2|
-% v(x,y) = arctan(y/x)
-% \frac{du}{dx} = \frac{x}{x^2+y^2}
-% \frac{dv}{dx} = \frac{1}{1+(y/x)^2}\frac{-y}{x^2}
-% \frac{dv}{dx} = \frac{-y}{(1+y^2/x^2)x^2}
-% \frac{dv}{dx} = \frac{-y}{x^2+y^2}
-% f'(z) = \frac{x}{x^2 + y^2} + i\frac{-y}{x^2+y^2}
-% f'(z) = \frac{x-yi}{x^2 + y^2}
+$log(z) = ln|z| + iArg(z)$\\
+$ln|\sqrt{x^2 + y^2}| + i arctan(y/x)$\\
+$u(x,y) = \frac{1}{2}ln|x^2 + y^2|$\\
+$v(x,y) = arctan(y/x)$\\
+$\frac{du}{dx} = \frac{x}{x^2+y^2}$\\
+$\frac{dv}{dx} = \frac{1}{1+(y/x)^2}\frac{-y}{x^2}$\\
+$\frac{dv}{dx} = \frac{-y}{(1+y^2/x^2)x^2}$\\
+$\frac{dv}{dx} = \frac{-y}{x^2+y^2}$\\
+$f'(z) = \frac{x}{x^2 + y^2} + i\frac{-y}{x^2+y^2}$\\
+$f'(z) = \frac{x-yi}{x^2 + y^2}$\\
+$g(z) = 1/z = 1/(x+yi) = (x-yi)/(x^2+y^2)$\\
 
 
-
-
-%todo
-\noindent{\bf Task 108} \\
+\noindent{\bf Task 108} Compute the first-order Taylor polynomial. Compare the effect of the original function on $\mathbb{R}$ near $x_0$ with the effect of the linearized version. \\
 %\noindent{\bf a} \\
 %T_1(x) = T_{f,x_0,1}(x) = f(x_0) + f'(x_0)(x-x_0)
 
@@ -2197,27 +2316,95 @@ $\frac{\partial v}{\partial x}v(x_0, y_0) = -\frac{\partial u}{\partial y}u(x_0,
 $f'(x) = 2x$\\
 $T_1(x) = 1 + 2(x-1) = 2x - 1$\\
 
+Here this line acts as a tangent line and just touches the original function at x = 1.\\
+
+
 \noindent{\bf b} $x \mapsto x^2, x_0 = -1$\\
 $f'(x) = 2x$\\
 $T_1(x) = -1 - 2(x+1) = -2x - 3$\\
+
+
+Here this line acts as a tangent line and just touches the original function at x = -1.\\
 
 
 \noindent{\bf c} $x \mapsto x^2, x_0 = 0$\\
 $f'(x) = 2x$\\
 $T_(x) = 0 + 0(x-0) = 0$\\
 
+Here this line acts as a tangent line and just touches the original function at x = 0.\\
+
+
 \noindent{\bf d} $x \mapsto e^x, x_0 = 0$\\
 $f'(x) = e^x$
 $T_1(x) = 1 + 1(x-1) = x$
 
 
+Here this line acts as a tangent line and just touches the original function at x = 0.\\
+
+
 %todo
-\noindent{\bf Task 109} \\
-%\noindent{\bf a} \\
+\noindent{\bf Task 109} Compare the effect of each function on $\mathbb{C}$ near the given value of $z_0$ with the effect of the first-order Taylor polynomial at that point. \\
+%T_1(x) = T_{f,x_0,1}(x) = f(x_0) + f'(x_0)(x-x_0)
+%$exp z = e^x(\cos y + i\sin y)$\\
+
+\noindent{\bf a} $z \mapsto z^2, z_0 = 1$ \\
+$T_1(z) = 1 + 2(z-1) = 2z - 1$\\
+
+
+
+\noindent{\bf b} $z \mapsto z^2, z_0 = i$\\
+$T_1(z) = -1 + 2i(z-i) = 2zi - 2 - 1 = 2zi - 3$\\
+
+
+
+\noindent{\bf c} $z \mapsto z^2, z_0 = 0$\\
+$T_1(z) = 0$\\
+
+
+
+\noindent{\bf d} $z \mapsto exp z, z_0 = 0$\\
+$T_1(z) = 1 + 1(z) = z + 1$\\
+
+
+
+\noindent{\bf e} $z \mapsto exp z, z_0 = \pi i$\\
+$T_1(z) = -1 - 1(z-\pi i) = -z + \pi i - 1$\\
+
+
+
+\noindent{\bf f} $z \mapsto exp z, z_0 = 2\pi i$\\
+$T_1(z) = 1 + 1(z - 2\pi i) = z + 1 -2\pi i$\\
+
+
 
 %todo
-\noindent{\bf Task 110} \\
-%\noindent{\bf a} \\
+\noindent{\bf Task 110} Determine the domain of each function below, and explain why it is holomorphic on its domain, using the derivative rules developed in this section. \\
+
+\noindent{\bf a} \\
+
+\noindent{\bf b} \\
+
+\noindent{\bf c} \\
+
+\noindent{\bf d} \\
+
+\noindent{\bf Task 111} \\
 
 
+\noindent{\bf Task 112} \\
+
+
+\noindent{\bf Task 113} \\
+
+
+\noindent{\bf Task 114} \\
+
+
+\noindent{\bf Task 115} \\
+
+
+\noindent{\bf Task 116} \\
+
+
+\noindent{\bf Task 117} \\
 \end{document}
