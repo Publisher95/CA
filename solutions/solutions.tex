@@ -2246,8 +2246,8 @@ With respect to y:\\
 $\frac{\partial u}{\partial y} = -2y$\\
 $\frac{\partial v}{\partial y} = 0$\\
 
-It does not hold here.\\
-
+It does not hold here.
+However, if both x and y are 0 then the property will hold, which means that the function is differentiable at 0.\\
 
 \noindent{\bf Task 105} Where is the function $f(x + iy) = x^3 + 3xy^2 - 3x + i(y^3 + 3x^2y - 3y)$ complex differentiable?\\
 %\noindent{\bf a} \\
@@ -2306,7 +2306,6 @@ $f'(z) = \frac{x}{x^2 + y^2} + i\frac{-y}{x^2+y^2}$\\
 $f'(z) = \frac{x-yi}{x^2 + y^2}$\\
 $g(z) = 1/z = 1/(x+yi) = (x-yi)/(x^2+y^2)$\\
 
-
 \noindent{\bf Task 108} Compute the first-order Taylor polynomial. Compare the effect of the original function on $\mathbb{R}$ near $x_0$ with the effect of the linearized version. \\
 %\noindent{\bf a} \\
 %T_1(x) = T_{f,x_0,1}(x) = f(x_0) + f'(x_0)(x-x_0)
@@ -2316,22 +2315,28 @@ $g(z) = 1/z = 1/(x+yi) = (x-yi)/(x^2+y^2)$\\
 $f'(x) = 2x$\\
 $T_1(x) = 1 + 2(x-1) = 2x - 1$\\
 
-Here this line acts as a tangent line and just touches the original function at x = 1.\\
-
+Here the line is linear and not quadratic and is tangental on the given point of 1. 
+Closer the original point, and the Taylor polynomial is accurate however, the farther away and the point loses accuracy.\\
 
 \noindent{\bf b} $x \mapsto x^2, x_0 = -1$\\
 $f'(x) = 2x$\\
 $T_1(x) = -1 - 2(x+1) = -2x - 3$\\
 
 
-Here this line acts as a tangent line and just touches the original function at x = -1.\\
+Here this line acts as a tangent line and just touches the original function at x = -1.
+Here the line is linear and not quadratic and is tangental on the given point of -1. 
+Closer the original point, and the Taylor polynomial is accurate however, the farther away and the point loses accuracy.\\
+
 
 
 \noindent{\bf c} $x \mapsto x^2, x_0 = 0$\\
 $f'(x) = 2x$\\
 $T_(x) = 0 + 0(x-0) = 0$\\
 
-Here this line acts as a tangent line and just touches the original function at x = 0.\\
+Here this line acts as a tangent line and just touches the original function at x = 0.
+Here the line is linear and not quadratic and is tangental on the given point of 0. 
+Closer the original point, and the Taylor polynomial is accurate however, the farther away and the point loses accuracy.\\
+
 
 
 \noindent{\bf d} $x \mapsto e^x, x_0 = 0$\\
@@ -2339,10 +2344,12 @@ $f'(x) = e^x$
 $T_1(x) = 1 + 1(x-1) = x$
 
 
-Here this line acts as a tangent line and just touches the original function at x = 0.\\
+Here this line acts as a tangent line and just touches the original function at x = 0.
+Here the line is linear and not exponential and is tangental on the given point of 0. 
+Closer the original point, and the Taylor polynomial is accurate however, the farther away and the point loses accuracy.\\
 
 
-%todo
+
 \noindent{\bf Task 109} Compare the effect of each function on $\mathbb{C}$ near the given value of $z_0$ with the effect of the first-order Taylor polynomial at that point. \\
 %T_1(x) = T_{f,x_0,1}(x) = f(x_0) + f'(x_0)(x-x_0)
 %$exp z = e^x(\cos y + i\sin y)$\\
@@ -2350,70 +2357,137 @@ Here this line acts as a tangent line and just touches the original function at 
 \noindent{\bf a} $z \mapsto z^2, z_0 = 1$ \\
 $T_1(z) = 1 + 2(z-1) = 2z - 1$\\
 
-Here the Taylor function will stretch the functions by 2 and move the function one to the left.\\
-
+When compared to the original function, the Taylor polynomial will only stretch and move the plane, while the original function will warp the function like a fish eye lens.
+However, at the chosen point, both functions will produce the same value at the point and roughly the same value around the point.\\
 
 \noindent{\bf b} $z \mapsto z^2, z_0 = i$\\
 $T_1(z) = -1 + 2i(z-i) = 2zi - 2 - 1 = 2zi - 3$\\
 
-Here the Taylor function will stretch by 2 and rotate the function by $90^o$, then moves the function to the left by 3.\\
-
+When compared to the last function, the Taylor polynomial for this point has wildly different equation. 
+The original equation remains the same but the Taylor polynomial will stretch and move the plane but will also rotate the plane, and like before will behavior similarly to the original function at the point.\\
 
 \noindent{\bf c} $z \mapsto z^2, z_0 = 0$\\
 $T_1(z) = 0$\\
 
-Here the Taylor function will make every point zero, thus every point in this co-domain will be zero.\\
+Here this Taylor function will rather trivial, every point will become zero. 
+It would follow that locally, the Taylor function follows the original function.\\ 
 
 \noindent{\bf d} $z \mapsto \exp z, z_0 = 0$\\
 $T_1(z) = 1 + 1(z) = z + 1$\\
 
-Here the Taylor function will move every point over to the right by one.\\
+Here the Taylor function will move the plane over to the right, while the original function will stretch the points exponentially.
+However, locally the points are rather similar.\\
 
 \noindent{\bf e} $z \mapsto \exp z, z_0 = \pi i$\\
 $T_1(z) = -1 - 1(z-\pi i) = -z - 1 + \pi i $\\
 
-Here the Taylor function will rotate the function by $180^o$, then move the function to the left by one, then move the function up by pi.\\
+Here the Taylor function will rotate the function by $180^o$, then move the function to the left by one, then move the function up by pi.
+Similiarly to the last function, the Taylor function will act as an aproximation to the function.\\
 
 \noindent{\bf f} $z \mapsto \exp z, z_0 = 2\pi i$\\
 $T_1(z) = 1 + 1(z - 2\pi i) = z + 1 - 2\pi i$\\
 
-Here the Taylor function will move one to the right and move two pi down.\\
+Here the Taylor function will move one to the right and move two pi down.
+Here, the function still acts as a aproximations to the original function but is completely different to the other functions.\\
 
 
 %todo
 \noindent{\bf Task 110} Determine the domain of each function below, and explain why it is holomorphic on its domain, using the derivative rules developed in this section. \\
 
 \noindent{\bf a}$\frac{2z + 1}{z(z^2 + 4)}$\\
-Here there are three points in the domain that the function can not have, $0, 2i, -2i$.\\
+
+Here there are three points in the domain that the function can not have, $0, 2i, -2i$.
 
 
 
 \noindent{\bf b}$\exp\frac{1}{z}$\\
-Here there is only one hole in the domain being the point $(0,0)$.\\
+
+Here there is only one hole in the domain being the point $(0,0)$.
 
 
 \noindent{\bf c}$\frac{\exp z}{z^2 - 3z + 2}$\\
-Here the bounds are 2 and 1 for the function.\\
+
+Here the bounds are 2 and 1 for the function.
 
 
 \noindent{\bf d}$\frac{z^3-i}{z^2+2iz-1}$\\
+
+Here the bounds of the function are $-i$.
+
 
 
 
 %todo
 \noindent{\bf Task 111} Where is the function $f$ of Task 105 holomorphic? \\
+$f(x + yi) = x^3 + 3xy^2 - 3x + i(y^3 + 3x^2y - 3y)$\\
+
+Here the functions bounds, based of the Cauchy-Riemann equations, are only the complex number line and the real number line.\\
+
+
+
+\noindent{\bf Task 112} Suppose $U \subset \mathbb{C}$ and $f : U \rightarrow \mathbb{C}$ is holomorphic. 
+Set $u(x,y) = \Re f(x + iy)$ and $v(x,y) = \Im f(x + iy)$. 
+Show that the gradients $\nabla u(x,y)$ and $\nabla v(x,y)$ are orthogonal at every point of $U$, and that $\nabla u(x,y) = 0$ if and only if $\nabla v(x,y) = 0$.\\
+
+%z \mapsto z^2; f(z) = z^2%
+%u(x,y) = x^2 - y^2%
+%v(x,y) = 2xy%
+
+%\nabla u = <2x,-2y>%
+%\nabla v = <2y,2x>%
+
+%\nabla u \dot \nabla v = (2x)*2y + (-2y)(2x)%
+%\nabla u \dot \nabla v = 0%
+Lets assume that our function, $f$ is holomorphic on $U$.
+Since we know that are function is holomorphic, we can use the Cauchy-Riemann equations.
+When finding the Cauchy-Riemann equations that when finding the parital derivatives of each function, that there were two partial derivatives in which they where the negation of each other. 
+Better said is the written identity:\\
+$\frac{\partial u}{\partial x} = \frac{\partial v}{\partial y}$\\
+$\frac{\partial v}{\partial x} = -\frac{\partial u}{\partial y}$\\
+
+Given that are function is holomorphic and that the individual functions are real functions, then we can represent each gradient as: $\nabla u = <\frac{\partial u}{\partial x},-\frac{\partial u}{\partial y}>, \nabla v = <\frac{\partial v}{\partial x}, \frac{\partial v}{\partial y}>$.
+Since we chose to represent both gradients as vectors, we can test for the orthogonal-ness by taking the dot/inner product of both.
+Such an inner product will look like:\\ 
+$\frac{\partial u}{\partial x}*\frac{\partial v}{\partial x} + -\frac{\partial u}{\partial y}*\frac{\partial v}{\partial y}$.\\
+Given our identity we know that these two multiplications must be the same number and since one of the numbers is negative then the sum has to be 0.
+Thus, the vectors are orthogonal to each other since the inner product of the two vector is 0.
+QED
+
+Next is the contrapostive proof for when the gradients are at zero.\\
+
+
+Lets assume that our function, $f$ is holomorphic on $U$ and our $\nabla u(x,y) \neq 0$.\\
+
+%$\frac{\partial u}{\partial x} = \frac{\partial v}{\partial y}$\\
+%$\frac{\partial v}{\partial x} = -\frac{\partial u}{\partial y}$\\
+
+Here we know that the inner product cannot be zero. 
+This is because of the Cauchy-Riemann equations, if $\frac{\partial v}{\partial y} = 0$ then so would $\frac{\partial u}{\parital x} = 0$. 
+However, this cannot be true because we described the entire gradient of $u(x,y) \neq 0$, and vise versa for the other part of the gradient.\\
+
+Since the inner product is not zero, then neither gradient can be zero, and since we know that $u(x,y)$ cannot be zero then $v(x,y)$ cannot be zero as well.
+QED.
+\\
+
+Now lets assume that instead that our $\nabla v(x,y) \neq 0$.\\
+
+Since the inner product is not zero, then neither gradient can be zero, and since we know that $v(x,y)$ cannot be zero then $u(x,y)$ cannot be zero as well.
+QED.
+\\
+
+
 
 
 %todo
-\noindent{\bf Task 112} \\
+\noindent{\bf Task 113} Plot some level curvers of Re $z^{-1}$ and Im $z^{-1}$ on the same diagram.
+What do you notice?\\
+
+
 
 
 %todo
-\noindent{\bf Task 113} \\
-
-
-%todo
-\noindent{\bf Task 114} \\
+\noindent{\bf Task 114} A power function $z \mapsto z^n$, where $n \geq 2$, is conformal at every point of $\mathbb{C}$ except 0. 
+Why? What happens to the angles between lines that pass through 0?\\
 
 
 %todo
