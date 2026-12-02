@@ -2125,7 +2125,7 @@ and defined as such:\\
 $\lim_{\Delta x \to 0} \frac{u(x_0 + \Delta x, y_0) + iv(x_0 +\Delta x, y_0) - u(x_0, y_0) - iv(x_0, y_0)}{\Delta x}$.\\
 When at this point, it obvious that these two limits can be split up into two different limits:\\
 $\lim_{\Delta x \to 0} \frac{u(x_0 + \Delta x, y_0) - u(x_0, y_0)}{\Delta x} + i\frac{v(x_0 +\Delta x, y_0) - v(x_0, y_0)}{\Delta x}$.\\
-Which both of these can be evaulated as parital deravtives with respect to x, and so: 
+Which both of these can be evaulated as partial deravtives with respect to x, and so: 
 $\frac{\partial u}{\partial x}u(x_0, y_0) + i\frac{\partial v}{\partial x}v(x_0, y_0)$\\ 
 
 
@@ -2286,7 +2286,7 @@ Here we can see that the equations hold:\\
 $\frac{\partial u}{\partial x} = e^x\cos y = \frac{\partial v}{\partial y} = e^x\cos y$\\
 $\frac{\partial v}{\partial x} = ie^x\sin y = -\frac{\partial u}{\partial y} = ie^x\sin y$\\
 
-Since this is true, we can see that if we reconstruct the derivative with the paritals, we get:\\
+Since this is true, we can see that if we reconstruct the derivative with the partials, we get:\\
 
 $e^x\cos y + ie^x\sin y$\\
 This is equal to exp z and thus is the derivative of exp z.\\
@@ -2457,7 +2457,7 @@ Show that the gradients $\nabla u(x,y)$ and $\nabla v(x,y)$ are orthogonal at ev
 %\nabla u \dot \nabla v = 0%
 Lets assume that our function, $f$ is holomorphic on $U$.
 Since we know that are function is holomorphic, we can use the Cauchy-Riemann equations.
-When finding the Cauchy-Riemann equations that when finding the parital derivatives of each function, that there were two partial derivatives in which they where the negation of each other. 
+When finding the Cauchy-Riemann equations that when finding the partial derivatives of each function, that there were two partial derivatives in which they where the negation of each other. 
 Better said is the written identity:\\
 $\frac{\partial u}{\partial x} = \frac{\partial v}{\partial y}$\\
 $\frac{\partial v}{\partial x} = -\frac{\partial u}{\partial y}$\\
@@ -2470,26 +2470,24 @@ Given our identity we know that these two multiplications must be the same numbe
 Thus, the vectors are orthogonal to each other since the inner product of the two vector is 0.
 QED
 
-Next is the contrapostive proof for when the gradients are at zero.\\
+Next is the contrapositive proof for when the gradients are at zero.\\
 
+$\nabla u = <\frac{\partial u}{\partial x},-\frac{\partial u}{\partial y}>, \nabla v = <\frac{\partial v}{\partial x}, \frac{\partial v}{\partial y}>$\\
 
 Lets assume that our function, $f$ is holomorphic on $U$ and our $\nabla u(x,y) \neq 0$.\\
 
 %$\frac{\partial u}{\partial x} = \frac{\partial v}{\partial y}$\\
 %$\frac{\partial v}{\partial x} = -\frac{\partial u}{\partial y}$\\
 
-Here we know that the inner product cannot be zero. 
-This is because of the Cauchy-Riemann equations, if $\frac{\partial v}{\partial y} = 0$ then so would $\frac{\partial u}{\parital x} = 0$. 
+Because of the Cauchy-Riemann equations, if $\frac{\partial v}{\partial y} = 0$ then so would $\frac{\partial u}{\partial x} = 0$. 
 However, this cannot be true because we described the entire gradient of $u(x,y) \neq 0$, and vise versa for the other part of the gradient.\\
-
-Since the inner product is not zero, then neither gradient can be zero, and since we know that $u(x,y)$ cannot be zero then $v(x,y)$ cannot be zero as well.
-QED.
+\\QED.
 \\
 
 Now lets assume that instead that our $\nabla v(x,y) \neq 0$.\\
-
-Since the inner product is not zero, then neither gradient can be zero, and since we know that $v(x,y)$ cannot be zero then $u(x,y)$ cannot be zero as well.
-QED.
+Because of the Cauchy-Riemann equations, if $\frac{\partial u}{\partial y} = 0$ then so would $\frac{\partial v}{\partial x} = 0$. 
+However, this cannot be true because we described the entire gradient of $v(x,y) \neq 0$, and vise versa for the other part of the gradient.\\
+\\QED.
 \\
 
 
@@ -2505,6 +2503,8 @@ What do you notice?\\
 %todo
 \noindent{\bf Task 114} A power function $z \mapsto z^n$, where $n \geq 2$, is conformal at every point of $\mathbb{C}$ except 0. 
 Why? What happens to the angles between lines that pass through 0?\\
+
+
 
 
 %todo
